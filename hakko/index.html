@@ -1,10 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ja">
 
 <head>
 
   <meta charset="utf-8" />
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <link rel="icon" href="./img/4/2.png" />
 
@@ -26,8 +25,6 @@
   <meta name="twitter:site" content="@abbbbbbbbboe" />
 
   <!--       ツイッター表記の指定 -->
-  <meta name="twitter:card" content="summary" />
-  <meta name="twitter:site" content="abbbbbbbboe" />
   <meta name="twitter:title" content="hakko!" />
   <meta name="twitter:description" content="オオタソラの個人メモサイト 発光！" />
   <meta name="twitter:image" content="https://otasora.website/hakko/img/4/2.png" />
@@ -44,18 +41,13 @@
 
 
 
-  <!-- Import the webpage's javascript file -->
-
+  <!-- フォント -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=BIZ+UDMincho&family=Open+Sans:wght@300&family=Zen+Kaku+Gothic+New:wght@300;400&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;700&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=LINE+Seed+JP:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=BIZ+UDMincho&family=LINE+Seed+JP:wght@400;700&family=Open+Sans:wght@300;400;700&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="common.css" />
   <!-- css切り替え -->
-  <meta http-equiv="content-type" content="text/html;charset=utf-8">
   <link rel="stylesheet" type="text/css" href="stylev4.css" media="all" id="cssMain">
 
 
@@ -86,12 +78,10 @@
 
         </div>
         <div class="cssbutton">
-          <form action="./setcss.cgi" method="get" name="mainForm">
-            <input type="button" id="setButton1" class="setButton">
-            <input type="button" id="setButton2" class="setButton">
-            <input type="button" id="setButton3" class="setButton">
-            <input type="button" id="setButton4" class="setButton">
-          </form>
+          <input type="button" id="setButton1" class="setButton">
+          <input type="button" id="setButton2" class="setButton">
+          <input type="button" id="setButton3" class="setButton">
+          <input type="button" id="setButton4" class="setButton">
         </div>
       </div>
 
@@ -102,6 +92,7 @@
 
 
       <div class="text">
+        <!-- 新しいメモはこのすぐ下に追加する。10件ごとに <hr> を入れる -->
         <p>
           各人で必要書類をクリアファイルにまとめて封筒に入れてください。
           <br>
@@ -1424,16 +1415,10 @@
         <p>
           おはようございます。おはようございます。今日は月曜？
         </p>
-
-
-
       </div>
-
-
-
     </div>
+
     <footer>
-      <!-- 10回に一回 -->
       <hr>
       <div class="name">
         <a href="https://otasora.website" target="_blank" class="otasoraWeb">
@@ -1443,7 +1428,7 @@
 
     </footer>
   </div>
-  <script type="text/javascript" src="main.js"></script>
+  <script src="main.js"></script>
 
 </body>
 
