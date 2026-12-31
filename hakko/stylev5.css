@@ -1,0 +1,64 @@
+/* テーマ5：青みグレー（仮） */
+:root {
+  /* 色 */
+  --main-color: #5a636c;
+  --hover-color: #ffffff;
+  --sub-link-bg: white;
+
+  /* 書体 */
+  --base-font: "BIZ UDMincho", serif;
+
+  /* メモ */
+  --memo-margin-top: 250px;
+  --memo-margin-bottom: 400px;
+  --memo-spacing: 1px;
+
+  /* 区切り線 */
+  --hr-border: 5px solid #b7cfe4;
+  @media screen and (max-width: 959px) {
+    --memo-spacing: 0.8px;
+  }
+}
+
+body {
+  background-image: url(./img/5/bg-2.png);
+  background-size: 5px;
+  /* cursor-2.png（5px）を15pxに拡大した画像。2行目はRetina用 */
+  cursor: url(./img/5/cursor-15px.png), auto;
+  cursor: image-set(url("./img/5/cursor-15px.png") 1x, url("./img/5/cursor-15px@2x.png") 2x), auto;
+}
+
+/* ---------- ヘッダー ---------- */
+header {
+  display: flex;
+}
+
+.head > a {
+  border: 20px solid #878d94aa;
+  background-color: white;
+  background-image: url(./img/5/bg-6.png);
+
+}
+
+.head .sub  p{
+  margin-left: 42px;
+  color: #fff;
+}
+
+::selection {
+  color: #fff;
+  background-color: var(--main-color);
+}
+
+.text p {
+  letter-spacing: 1.5px;
+  line-height: 42px;
+  transform: scale(1, 0.9);
+  width: fit-content;
+  text-decoration: underline dotted #b7cfe4 5px;
+  text-underline-offset: 4px;
+  background-image: url(./img/5/bg-4.png);
+  background-size: 5px;
+
+
+}

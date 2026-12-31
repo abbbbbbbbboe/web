@@ -9,6 +9,7 @@ body {
   margin: 0;
   background-repeat: repeat;
   background-attachment: fixed;
+  image-rendering: pixelated; /* 背景のドットをぼかさない */
 }
 
 /* 8段の背景。テーマ4だけで表示する */
@@ -52,6 +53,7 @@ body {
 /* ---------- メモ ---------- */
 .main {
   margin-left: 20px;
+  margin-right: 20px;
   font-family: var(--base-font);
 }
 
@@ -135,6 +137,7 @@ footer hr {
   transform: translate(-50%, -50%);
   z-index: 9999;
   opacity: 0;
+  image-rendering: auto; /* bodyの指定を引き継がない */
 }
 
 
@@ -142,12 +145,14 @@ footer hr {
 body.cursor-memo #custom-cursor {
   opacity: 1;
   background: url("./img/memolink.png") center / contain no-repeat;
+  image-rendering: pixelated; /* ドットをぼかさない */
 }
 
 /* otasoraWeb 用 */
 body.cursor-otasora #custom-cursor {
   opacity: 1;
   background: url("./img/otasoraweb.png") center / contain no-repeat;
+  image-rendering: pixelated; /* ドットをぼかさない */
 }
 
 /* hover中は本物カーソルを消す */
@@ -167,23 +172,23 @@ body.cursor-otasora * {
   @media screen and (max-width: 959px) {
     display: flex;
     flex-direction: column;
-    gap: 15px;
-    width: 40px;
+    gap: 12px;
+    width: 20px;
+    margin-right: 10px;
   }
 }
 
 .setButton {
-  width: 10px;
-  height: 8px;
+  width: 15px;
+  height: 15px;
   margin-left: 4px;
-  padding: 5px 10px;
   border: none;
   @media screen and (max-width: 959px) {
     -webkit-appearance: none;
-    height: 10px;
+    height: 13px;
+    width: 13px;
     margin-top: 2px;
     margin-bottom: 2px;
-    padding: 6px 10px;
     border-radius: 0;
   }
 }
@@ -206,4 +211,11 @@ body.cursor-otasora * {
 #setButton4 {
   background: linear-gradient(to right, rgb(0, 0, 0), rgb(255, 255, 255));
   cursor: url(./img/4/cssbutton4.png), auto;
+}
+
+#setButton5 {
+  background-color: #3d4a57;
+  /* cursor.png（5px）を15pxに拡大した画像。2行目はRetina用 */
+  cursor: url(./img/5/cssbutton5.png), auto;
+  cursor: image-set(url("./img/5/cssbutton5.png") 1x, url("./img/5/cssbutton5@2x.png") 2x), auto;
 }

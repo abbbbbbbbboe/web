@@ -11,6 +11,9 @@ window.onload = function(){
         document.getElementById("setButton4").onclick = function(){
         document.getElementById("cssMain").href = "stylev4.css";
         }
+    document.getElementById("setButton5").onclick = function(){
+        document.getElementById("cssMain").href = "stylev5.css";
+        }
     }
 
 

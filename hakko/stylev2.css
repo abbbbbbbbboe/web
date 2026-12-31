@@ -22,7 +22,6 @@ body {
 
 header {
   display: flex;
-  width: 100vw;
 }
 
 .head > a {
