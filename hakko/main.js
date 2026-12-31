@@ -16,6 +16,16 @@ window.onload = function(){
         }
     }
 
+// 選んだテーマを保存する（復元は index.html の <head> で行う）
+function saveTheme(fileName) {
+  try {
+    localStorage.setItem("hakkoTheme", fileName);
+  } catch (e) {} // 保存が使えない環境では何もしない
+}
+["style.css", "stylev2.css", "stylev3.css", "stylev4.css", "stylev5.css"].forEach((fileName, i) => {
+  document.getElementById("setButton" + (i + 1)).addEventListener("click", () => saveTheme(fileName));
+});
+
 
 const cursor = document.getElementById("custom-cursor");
 

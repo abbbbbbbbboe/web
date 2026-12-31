@@ -48,7 +48,19 @@
 
   <link rel="stylesheet" href="common.css" />
   <!-- css切り替え -->
-  <link rel="stylesheet" type="text/css" href="stylev5.css" media="all" id="cssMain">
+  <script>
+    // 前回選んだテーマを読み込む。保存がなければ初期テーマにする
+    {
+      let theme = "stylev5.css"; // 初期テーマ（変えるときは下の noscript も）
+      try {
+        const saved = localStorage.getItem("hakkoTheme");
+        if (/^style(v[2-5])?\.css$/.test(saved)) theme = saved;
+      } catch (e) {} // 保存が使えない環境では初期テーマのまま
+      // 別のテーマが一瞬見えないよう、最初から1つだけ読み込む
+      document.write('<link rel="stylesheet" href="' + theme + '" id="cssMain">');
+    }
+  </script>
+  <noscript><link rel="stylesheet" href="stylev5.css"></noscript>
 
 
 </head>
